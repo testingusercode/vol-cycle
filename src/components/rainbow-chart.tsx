@@ -124,7 +124,7 @@ export function RainbowChart({
   span,
   origin,
   halvingLabel = "Halving",
-  windowLabel = "Aug\u2013Sep 2029",
+  windowLabel = "Aug–Sep 2029",
 }: Props) {
   const wrapRef = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(720);
@@ -387,7 +387,7 @@ export function RainbowChart({
         </div>
       ) : active ? (
         <div className="pointer-events-none absolute top-3 left-3 rounded-md bg-surface/95 px-3 py-2 font-mono text-xs text-fg">
-          <div className="text-muted">{fmtMonth(active.t)} \u00b7 latest</div>
+          <div className="text-muted">{fmtMonth(active.t)} · latest</div>
           <div className="mt-1 text-sm text-fg">{exactPrice(active.price)}</div>
           <div className="text-muted">{active.pct.toFixed(1)} percentile</div>
         </div>
