@@ -128,7 +128,7 @@ export function MvrvChart({ data }: { data: MvrvSnap }) {
         <clipPath id={clipId}>
           <rect x={padL} y={padT} width={innerW} height={innerH} />
         </clipPath>
-        <g clipPath={`url(#${clipId})}>
+        <g clipPath={`url(#${clipId})`}>
           <path d={line((point) => yCap(point.realized))} fill="none" stroke="#3aa0c8" strokeWidth={1.6} />
           <path d={line((point) => yCap(point.mcap))} fill="none" stroke="#111" strokeWidth={1.5} />
           <path d={line((point) => yZ(point.z))} fill="none" stroke="#f0a020" strokeWidth={1.5} />
